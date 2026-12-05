@@ -8,3 +8,4 @@ for i in range(n):
 for j in range(n-1,-1,-1):
     res[j] *= r
     r *= nums[j]
+print(r)
